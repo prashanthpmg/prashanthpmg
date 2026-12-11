@@ -177,14 +177,13 @@ Percentage: 65%
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prashanthpmg&show_icons=true&theme=tokyonight" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prashanthpmg&layout=compact&theme=tokyonight" height="165" alt="Most used languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=prashanthpmg&show_icons=true&theme=tokyonight" height="165" alt="GitHub statistics" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=prashanthpmg&layout=compact&theme=tokyonight" height="165" alt="Most used languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=prashanthpmg&theme=tokyonight" alt="GitHub contribution streak" />
 </p>
-
 ---
 
 ## 🤝 Connect With Me
