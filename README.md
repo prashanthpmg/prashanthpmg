@@ -27,17 +27,15 @@ I have worked on projects involving HR management, hostel management, and blockc
 
 ### Programming Languages
 
-\<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" alt="Java" /> \<img src="[https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-336791?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="SQL" /> \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python" />
-
----
+\<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" alt="Java" />
+\<img src="[https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-336791?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="SQL" />
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python" />
 
 ### Frontend
 
 \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5" />
 \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3" />
 \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript" />
-
----
 
 ### Backend
 
@@ -48,14 +46,10 @@ I have worked on projects involving HR management, hostel management, and blockc
 \<img src="[https://img.shields.io/badge/JSP-007396?style=for-the-badge](https://img.shields.io/badge/JSP-007396?style=for-the-badge)" alt="JSP" />
 \<img src="[https://img.shields.io/badge/REST_API-009688?style=for-the-badge](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)" alt="REST API" />
 
----
-
 ### Database
 
 \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="MySQL" />
 \<img src="[https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" alt="SQLite" />
-
----
 
 ### AI & Machine Learning
 
@@ -64,28 +58,16 @@ I have worked on projects involving HR management, hostel management, and blockc
 \<img src="[https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge\&logo=googlegemini\&logoColor=white)" alt="Gemini API" />
 \<img src="[https://img.shields.io/badge/Prompt_Engineering-6C63FF?style=for-the-badge](https://img.shields.io/badge/Prompt_Engineering-6C63FF?style=for-the-badge)" alt="Prompt Engineering" />
 
----
-
 ### AI Tools
 
 \<img src="[https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge\&logo=openai\&logoColor=white)" alt="ChatGPT" />
 \<img src="[https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white](https://img.shields.io/badge/Claude-D97757?style=for-the-badge\&logo=anthropic\&logoColor=white)" alt="Claude" />
-\<img src="[https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge\&logo=googlegemini\&logoColor=white)" alt="Google Gemini" />
+\<img src="[https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge\&logo=googlegemini\&logoColor=white)" alt="Google Gemini" />
 \<img src="[https://img.shields.io/badge/Microsoft_Copilot-258FFA?style=for-the-badge&logo=microsoftcopilot&logoColor=white](https://img.shields.io/badge/Microsoft_Copilot-258FFA?style=for-the-badge\&logo=microsoftcopilot\&logoColor=white)" alt="Microsoft Copilot" />
-
----
 
 ### Tools
 
-\<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git" />
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
-\<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" alt="VS Code" />
-\<img src="[https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge\&logo=intellijidea\&logoColor=white)" alt="IntelliJ IDEA" />
-\<img src="[https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge\&logo=eclipseide\&logoColor=white)" alt="Eclipse" />
-\<img src="[https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge\&logo=xampp\&logoColor=white)" alt="XAMPP" />
-\<img src="[https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge\&logo=apachemaven\&logoColor=white)" alt="Maven" />
-\<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)" alt="Postman" />
-\<img src="[https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black](https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=for-the-badge\&logo=apachetomcat\&logoColor=black)" alt="Apache Tomcat" />
+\<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git" /> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" /> \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" alt="VS Code" /> \<img src="[https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge\&logo=intellijidea\&logoColor=white)" alt="IntelliJ IDEA" /> \<img src="[https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge\&logo=eclipseide\&logoColor=white)" alt="Eclipse" /> \<img src="[https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge\&logo=xampp\&logoColor=white)" alt="XAMPP" /> \<img src="[https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge\&logo=apachemaven\&logoColor=white)" alt="Maven" /> \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)" alt="Postman" /> \<img src="[https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black](https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=for-the-badge\&logo=apachetomcat\&logoColor=black)" alt="Apache Tomcat" />
 
 ---
 
@@ -137,13 +119,19 @@ I have worked on projects involving HR management, hostel management, and blockc
 ## 🎓 Education
 
 **Bachelor of Engineering — Information Science and Engineering**
+
 PES Institute of Technology and Management, Shimoga
+
 October 2022 – June 2026
+
 CGPA: **7.71/10**
 
 **12th Grade — PCMC**
+
 Akshara Pre University, Shikaripur
+
 August 2020 – June 2022
+
 Percentage: **65%**
 
 ---
