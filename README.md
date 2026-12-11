@@ -1,6 +1,6 @@
 # Hi, I'm Prashanth M 👋
 
-<img src="https://github.com/prashanthpmg/prashanthpmg/blob/main/assets/banner.png?raw=true" width="100%" alt="Prashanth M GitHub Banner" />
+<img src="https://github.com/prashanthpmg/prashanthpmg/blob/main/banner.png?raw=true" width="100%" alt="Prashanth M GitHub Banner" />
 
 ### Java Full Stack Developer | Software Development Enthusiast
 
